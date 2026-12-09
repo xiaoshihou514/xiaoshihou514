@@ -1,39 +1,39 @@
 <svg width="800" height="250" xmlns="http://www.w3.org/2000/svg">
 <rect width="800" height="250" fill="#212830"/>
-<rect x="10" y="40" width="501.3988187752564" height="50" fill="#3572A5"/>
-<rect x="511.3988187752564" y="40" width="81.7679885134035" height="50" fill="#dea584"/>
-<rect x="593.1668072886599" y="40" width="73.37507586186479" height="50" fill="#41b883"/>
-<rect x="666.5418831505247" y="40" width="55.05277025326761" height="50" fill="#3178c6"/>
-<rect x="721.5946534037922" y="40" width="27.079355211155026" height="50" fill="#c22d40"/>
-<rect x="748.6740086149473" y="40" width="17.45192948177095" height="50" fill="#239dad"/>
-<rect x="766.1259380967183" y="40" width="14.79343369302959" height="50" fill="#89e051"/>
-<rect x="780.9193717897479" y="40" width="12.30368429622393" height="50" fill="#3D6117"/>
-<rect x="793.2230560859717" y="40" width="5.456133339254259" height="50" fill="#f1e05a"/>
-<rect x="798.679189425226" y="40" width="4.9706174045620735" height="50" fill="None"/>
-<rect x="803.6498068297881" y="40" width="2.3713308761490297" height="50" fill="#f34b7d"/>
-<rect x="806.0211377059371" y="40" width="1.5098361383720413" height="50" fill="#000080"/>
-<rect x="807.5309738443092" y="40" width="1.1901061325991387" height="50" fill="#cc0000"/>
-<rect x="808.7210799769083" y="40" width="0.8910993679411461" height="50" fill="#663399"/>
-<rect x="809.6121793448494" y="40" width="0.216113800198351" height="50" fill="#A97BFF"/>
-<rect x="809.8282931450478" y="40" width="0.08289296445964149" height="50" fill="#000000"/>
-<rect x="809.9111861095075" y="40" width="0.06809064937756265" height="50" fill="#000000"/>
-<rect x="809.9792767588851" y="40" width="0.020723241114910373" height="50" fill="#012456"/>
+<rect x="10" y="40" width="506.9605422433802" height="50" fill="#3572A5"/>
+<rect x="516.9605422433801" y="40" width="80.0660405646024" height="50" fill="#dea584"/>
+<rect x="597.0265828079825" y="40" width="68.77695391597597" height="50" fill="#41b883"/>
+<rect x="665.8035367239585" y="40" width="53.774196056075255" height="50" fill="#3178c6"/>
+<rect x="719.5777327800338" y="40" width="27.08847732817052" height="50" fill="#c22d40"/>
+<rect x="746.6662101082043" y="40" width="17.7539544749516" height="50" fill="#3D6117"/>
+<rect x="764.4201645831558" y="40" width="14.79841709947175" height="50" fill="#89e051"/>
+<rect x="779.2185816826276" y="40" width="13.998822819532311" height="50" fill="#239dad"/>
+<rect x="793.2174045021599" y="40" width="5.457971325660684" height="50" fill="#f1e05a"/>
+<rect x="798.6753758278205" y="40" width="4.972291837104876" height="50" fill="None"/>
+<rect x="803.6476676649254" y="40" width="2.3721296971536665" height="50" fill="#f34b7d"/>
+<rect x="806.0197973620791" y="40" width="1.5103447509967165" height="50" fill="#000080"/>
+<rect x="807.5301421130758" y="40" width="1.1905070390209411" height="50" fill="#cc0000"/>
+<rect x="808.7206491520968" y="40" width="0.8913995491176699" height="50" fill="#663399"/>
+<rect x="809.6120487012145" y="40" width="0.2161866016132555" height="50" fill="#A97BFF"/>
+<rect x="809.8282353028277" y="40" width="0.0829208882900158" height="50" fill="#000000"/>
+<rect x="809.9111561911177" y="40" width="0.06811358680965585" height="50" fill="#000000"/>
+<rect x="809.9792697779274" y="40" width="0.02073022207250395" height="50" fill="#012456"/>
 <circle cx="16" cy="116" r="6" fill="#3572A5" />
-<text x="27" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Python (169.4k lines, 62.7%)</text>
+<text x="27" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Python (171.2k lines, 63.4%)</text>
 <circle cx="266" cy="116" r="6" fill="#dea584" />
-<text x="277" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Rust (27.6k lines, 10.2%)</text>
+<text x="277" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Rust (27.0k lines, 10.0%)</text>
 <circle cx="516" cy="116" r="6" fill="#41b883" />
-<text x="527" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Vue (24.8k lines, 9.2%)</text>
+<text x="527" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Vue (23.2k lines, 8.6%)</text>
 <circle cx="16" cy="136" r="6" fill="#3178c6" />
-<text x="27" y="140" font-size="15" font-family="sans-serif" fill="#FFF">TypeScript (18.6k lines, 6.9%)</text>
+<text x="27" y="140" font-size="15" font-family="sans-serif" fill="#FFF">TypeScript (18.2k lines, 6.7%)</text>
 <circle cx="266" cy="136" r="6" fill="#c22d40" />
 <text x="277" y="140" font-size="15" font-family="sans-serif" fill="#FFF">Scala (9.1k lines, 3.4%)</text>
-<circle cx="516" cy="136" r="6" fill="#239dad" />
-<text x="527" y="140" font-size="15" font-family="sans-serif" fill="#FFF">Typst (5.9k lines, 2.2%)</text>
+<circle cx="516" cy="136" r="6" fill="#3D6117" />
+<text x="527" y="140" font-size="15" font-family="sans-serif" fill="#FFF">TeX (6.0k lines, 2.2%)</text>
 <circle cx="16" cy="156" r="6" fill="#89e051" />
 <text x="27" y="160" font-size="15" font-family="sans-serif" fill="#FFF">Shell (5.0k lines, 1.8%)</text>
-<circle cx="266" cy="156" r="6" fill="#3D6117" />
-<text x="277" y="160" font-size="15" font-family="sans-serif" fill="#FFF">TeX (4.2k lines, 1.5%)</text>
+<circle cx="266" cy="156" r="6" fill="#239dad" />
+<text x="277" y="160" font-size="15" font-family="sans-serif" fill="#FFF">Typst (4.7k lines, 1.7%)</text>
 <circle cx="516" cy="156" r="6" fill="#f1e05a" />
 <text x="527" y="160" font-size="15" font-family="sans-serif" fill="#FFF">JavaScript (1.8k lines, 0.7%)</text>
 <circle cx="16" cy="176" r="6" fill="None" />
