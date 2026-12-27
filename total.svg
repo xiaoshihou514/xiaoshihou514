@@ -1,64 +1,64 @@
 <svg width="800" height="390" xmlns="http://www.w3.org/2000/svg">
 <rect width="800" height="390" fill="#212830"/>
-<rect x="10" y="40" width="520.3459324007523" height="50" fill="#3572A5"/>
-<rect x="530.3459324007523" y="40" width="52.154867068110065" height="50" fill="#f34b7d"/>
-<rect x="582.5007994688624" y="40" width="47.0667335270787" height="50" fill="#dea584"/>
-<rect x="629.5675329959411" y="40" width="33.68978173446584" height="50" fill="#5e5086"/>
-<rect x="663.257314730407" y="40" width="22.140722438925494" height="50" fill="#89e051"/>
-<rect x="685.3980371693325" y="40" width="17.33613697582116" height="50" fill="#3D6117"/>
-<rect x="702.7341741451537" y="40" width="16.895270281342807" height="50" fill="#555555"/>
-<rect x="719.6294444264965" y="40" width="16.595990341760647" height="50" fill="#ec915c"/>
-<rect x="736.2254347682572" y="40" width="12.988150068850304" height="50" fill="#239dad"/>
-<rect x="749.2135848371075" y="40" width="12.654035292746066" height="50" fill="None"/>
-<rect x="761.8676201298535" y="40" width="11.234422062437698" height="50" fill="#c22d40"/>
-<rect x="773.1020421922913" y="40" width="8.961917189540372" height="50" fill="#b07219"/>
-<rect x="782.0639593818316" y="40" width="6.5208566560523415" height="50" fill="#000000"/>
-<rect x="788.584816037884" y="40" width="5.91405627792581" height="50" fill="#00B4AB"/>
-<rect x="794.4988723158099" y="40" width="5.167916553710963" height="50" fill="#A97BFF"/>
-<rect x="799.6667888695208" y="40" width="1.9942007488553433" height="50" fill="#000080"/>
-<rect x="801.6609896183761" y="40" width="1.2997514272216455" height="50" fill="#000000"/>
-<rect x="802.9607410455977" y="40" width="0.8023249444117478" height="50" fill="#000000"/>
-<rect x="803.7630659900095" y="40" width="0.7420194747337406" height="50" fill="#000000"/>
-<rect x="804.5050854647433" y="40" width="0.6442571915911326" height="50" fill="#000000"/>
-<rect x="805.1493426563344" y="40" width="0.6195356947044961" height="50" fill="#384d54"/>
-<rect x="805.7688783510389" y="40" width="0.5764603592202053" height="50" fill="#000000"/>
-<rect x="806.345338710259" y="40" width="0.43749558126653665" height="50" fill="#DA3434"/>
-<rect x="806.7828342915255" y="40" width="0.4344990361893685" height="50" fill="#3c5caa"/>
-<rect x="807.2173333277149" y="40" width="0.42813137790038636" height="50" fill="#000000"/>
-<rect x="807.6454647056153" y="40" width="0.39142370070507765" height="50" fill="#41b883"/>
-<rect x="808.0368884063204" y="40" width="0.36108368179875117" height="50" fill="#000000"/>
-<rect x="808.3979720881191" y="40" width="0.34272984320109673" height="50" fill="#427819"/>
-<rect x="808.7407019313202" y="40" width="0.33261650356565453" height="50" fill="#000000"/>
-<rect x="809.0733184348859" y="40" width="0.32849625408454847" height="50" fill="#000000"/>
-<rect x="809.4018146889705" y="40" width="0.16443541110959722" height="50" fill="#000000"/>
-<rect x="809.5662501000801" y="40" width="0.16106429789778315" height="50" fill="#724b3b"/>
-<rect x="809.7273143979779" y="40" width="0.10750105464340413" height="50" fill="#199f4b"/>
-<rect x="809.8348154526213" y="40" width="0.05019213004256499" height="50" fill="#cc0000"/>
-<rect x="809.8850075826639" y="40" width="0.038955086003184765" height="50" fill="#000000"/>
-<rect x="809.9239626686671" y="40" width="0.038580517868538756" height="50" fill="#0050b2"/>
-<rect x="809.9625431865356" y="40" width="0.03745681346460074" height="50" fill="#db5855"/>
+<rect x="10" y="40" width="531.8588778066922" height="50" fill="#3572A5"/>
+<rect x="541.8588778066922" y="40" width="49.875258125236186" height="50" fill="#f34b7d"/>
+<rect x="591.7341359319284" y="40" width="45.00951906768657" height="50" fill="#dea584"/>
+<rect x="636.743654999615" y="40" width="32.533898805952504" height="50" fill="#5e5086"/>
+<rect x="669.2775538055675" y="40" width="21.19662650688722" height="50" fill="#89e051"/>
+<rect x="690.4741803124548" y="40" width="16.57840111900536" height="50" fill="#3D6117"/>
+<rect x="707.0525814314601" y="40" width="16.15680402899241" height="50" fill="#555555"/>
+<rect x="723.2093854604525" y="40" width="15.870605154803503" height="50" fill="#ec915c"/>
+<rect x="739.079990615256" y="40" width="12.49209729328937" height="50" fill="#239dad"/>
+<rect x="751.5720879085453" y="40" width="12.398966245368074" height="50" fill="None"/>
+<rect x="763.9710541539134" y="40" width="10.743382770397938" height="50" fill="#c22d40"/>
+<rect x="774.7144369243114" y="40" width="8.570205586788287" height="50" fill="#b07219"/>
+<rect x="783.2846425110996" y="40" width="6.235840051007158" height="50" fill="#000000"/>
+<rect x="789.5204825621067" y="40" width="5.6555619831898465" height="50" fill="#00B4AB"/>
+<rect x="795.1760445452966" y="40" width="4.942034877577447" height="50" fill="#A97BFF"/>
+<rect x="800.1180794228741" y="40" width="1.9070373043576376" height="50" fill="#000080"/>
+<rect x="802.0251167272318" y="40" width="1.2429412934111574" height="50" fill="#000000"/>
+<rect x="803.2680580206429" y="40" width="0.7672565563362245" height="50" fill="#000000"/>
+<rect x="804.0353145769791" y="40" width="0.7095869458926523" height="50" fill="#000000"/>
+<rect x="804.7449015228717" y="40" width="0.6160977016331962" height="50" fill="#000000"/>
+<rect x="805.3609992245049" y="40" width="0.5924567433147131" height="50" fill="#384d54"/>
+<rect x="805.9534559678197" y="40" width="0.5516223607646059" height="50" fill="#000000"/>
+<rect x="806.5050783285842" y="40" width="0.4183733229695193" height="50" fill="#DA3434"/>
+<rect x="806.9234516515537" y="40" width="0.41550775226424863" height="50" fill="#3c5caa"/>
+<rect x="807.338959403818" y="40" width="0.4094184145155484" height="50" fill="#000000"/>
+<rect x="807.7483778183336" y="40" width="0.3743151733759826" height="50" fill="#41b883"/>
+<rect x="808.1226929917095" y="40" width="0.34530126998511695" height="50" fill="#000000"/>
+<rect x="808.4679942616947" y="40" width="0.327749649415334" height="50" fill="#427819"/>
+<rect x="808.79574391111" y="40" width="0.3180783482850455" height="50" fill="#000000"/>
+<rect x="809.1138222593951" y="40" width="0.3141381885652983" height="50" fill="#000000"/>
+<rect x="809.4279604479603" y="40" width="0.15724819245172855" height="50" fill="#000000"/>
+<rect x="809.585208640412" y="40" width="0.15402442540829905" height="50" fill="#724b3b"/>
+<rect x="809.7392330658204" y="40" width="0.10280234905158565" height="50" fill="#199f4b"/>
+<rect x="809.8420354148719" y="40" width="0.04799830931328389" height="50" fill="#cc0000"/>
+<rect x="809.8900337241852" y="40" width="0.03725241916851884" height="50" fill="#000000"/>
+<rect x="809.9272861433537" y="40" width="0.03689422283036001" height="50" fill="#0050b2"/>
+<rect x="809.9641803661841" y="40" width="0.0358196338158835" height="50" fill="#db5855"/>
 <circle cx="16" cy="116" r="6" fill="#3572A5" />
-<text x="27" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Python (1389.2k lines, 65.0%)</text>
+<text x="27" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Python (1484.8k lines, 66.5%)</text>
 <circle cx="266" cy="116" r="6" fill="#f34b7d" />
-<text x="277" y="120" font-size="15" font-family="sans-serif" fill="#FFF">C++ (139.2k lines, 6.5%)</text>
+<text x="277" y="120" font-size="15" font-family="sans-serif" fill="#FFF">C++ (139.2k lines, 6.2%)</text>
 <circle cx="516" cy="116" r="6" fill="#dea584" />
-<text x="527" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Rust (125.7k lines, 5.9%)</text>
+<text x="527" y="120" font-size="15" font-family="sans-serif" fill="#FFF">Rust (125.7k lines, 5.6%)</text>
 <circle cx="16" cy="136" r="6" fill="#5e5086" />
-<text x="27" y="140" font-size="15" font-family="sans-serif" fill="#FFF">Haskell (89.9k lines, 4.2%)</text>
+<text x="27" y="140" font-size="15" font-family="sans-serif" fill="#FFF">Haskell (90.8k lines, 4.1%)</text>
 <circle cx="266" cy="136" r="6" fill="#89e051" />
-<text x="277" y="140" font-size="15" font-family="sans-serif" fill="#FFF">Shell (59.1k lines, 2.8%)</text>
+<text x="277" y="140" font-size="15" font-family="sans-serif" fill="#FFF">Shell (59.2k lines, 2.6%)</text>
 <circle cx="516" cy="136" r="6" fill="#3D6117" />
-<text x="527" y="140" font-size="15" font-family="sans-serif" fill="#FFF">TeX (46.3k lines, 2.2%)</text>
+<text x="527" y="140" font-size="15" font-family="sans-serif" fill="#FFF">TeX (46.3k lines, 2.1%)</text>
 <circle cx="16" cy="156" r="6" fill="#555555" />
-<text x="27" y="160" font-size="15" font-family="sans-serif" fill="#FFF">C (45.1k lines, 2.1%)</text>
+<text x="27" y="160" font-size="15" font-family="sans-serif" fill="#FFF">C (45.1k lines, 2.0%)</text>
 <circle cx="266" cy="156" r="6" fill="#ec915c" />
-<text x="277" y="160" font-size="15" font-family="sans-serif" fill="#FFF">Zig (44.3k lines, 2.1%)</text>
+<text x="277" y="160" font-size="15" font-family="sans-serif" fill="#FFF">Zig (44.3k lines, 2.0%)</text>
 <circle cx="516" cy="156" r="6" fill="#239dad" />
-<text x="527" y="160" font-size="15" font-family="sans-serif" fill="#FFF">Typst (34.7k lines, 1.6%)</text>
+<text x="527" y="160" font-size="15" font-family="sans-serif" fill="#FFF">Typst (34.9k lines, 1.6%)</text>
 <circle cx="16" cy="176" r="6" fill="None" />
-<text x="27" y="180" font-size="15" font-family="sans-serif" fill="#FFF">Lean (33.8k lines, 1.6%)</text>
+<text x="27" y="180" font-size="15" font-family="sans-serif" fill="#FFF">Lean (34.6k lines, 1.5%)</text>
 <circle cx="266" cy="176" r="6" fill="#c22d40" />
-<text x="277" y="180" font-size="15" font-family="sans-serif" fill="#FFF">Scala (30.0k lines, 1.4%)</text>
+<text x="277" y="180" font-size="15" font-family="sans-serif" fill="#FFF">Scala (30.0k lines, 1.3%)</text>
 <circle cx="516" cy="176" r="6" fill="#b07219" />
 <text x="527" y="180" font-size="15" font-family="sans-serif" fill="#FFF">Java (23.9k lines, 1.1%)</text>
 <circle cx="16" cy="196" r="6" fill="#000000" />
